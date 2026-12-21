@@ -41,7 +41,7 @@ The intended concept is for the MAX30102 module to provide optical pulse/oxygen-
 ## PCB preview
 <img width="725" height="495" alt="image" src="https://github.com/user-attachments/assets/6730a27b-ee5a-4bde-9be2-05206a7fdfd7" />
 
-![3D render of the DIY SpO₂ Monitor PCB]
+[3D render of the DIY SpO₂ Monitor PCB]
 
 ## Repository contents
 
