@@ -54,9 +54,9 @@ DIY-SpO2-Monitor/
 │       ├── Practise.kicad_pcb
 │       ├── fp-lib-table
 │       ├── New.pretty/
-│       │   ├── MAX30102_MODULE.kicad_mod
-│       │   └── SSD1306_MODULE.kicad_mod
-│       └── Libraries/
+│           ├── MAX30102_MODULE.kicad_mod
+│           └── SSD1306_MODULE.kicad_mod
+│       
 ├── Manufacturing/
 │   ├── Gerber/
 │   └── Drill/
