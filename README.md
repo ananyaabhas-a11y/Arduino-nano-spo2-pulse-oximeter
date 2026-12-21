@@ -39,8 +39,9 @@ The intended concept is for the MAX30102 module to provide optical pulse/oxygen-
 5. **3D inspection and manufacturing export** – reviewed the PCB in KiCad's 3D viewer and exported the supplied Gerber files.
 
 ## PCB preview
+<img width="725" height="495" alt="image" src="https://github.com/user-attachments/assets/6730a27b-ee5a-4bde-9be2-05206a7fdfd7" />
 
-![3D render of the DIY SpO₂ Monitor PCB](Images/PCB_3D_Render.webp)
+![3D render of the DIY SpO₂ Monitor PCB]
 
 ## Repository contents
 
